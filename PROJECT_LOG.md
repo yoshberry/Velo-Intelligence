@@ -410,3 +410,60 @@ All nine core project audit stages have been completed. The project has been tes
 Public publication and cloud deployment remain outstanding.
 
 **Overall core audit progress: 9/9 stages completed (100%).**
+
+---
+
+## Final Milestone — Public Release and Cloud Deployment
+
+**Date:** 9 December 2026
+**Status:** Completed
+
+### Completed Release Activities
+
+- Corrected the supplementary season lookup and documented dataset attribution.
+- Published the GitHub repository publicly.
+- Retained the original vertical navigation and dashboard design.
+- Successfully deployed the application to Streamlit Community Cloud.
+- Verified the functionality of all six dashboard pages online.
+- Confirmed that the demand prediction simulator works in the cloud environment.
+- Added the live application link to the README.
+- Documented future AI-assisted business intelligence and automated reporting opportunities.
+
+### Project Links
+
+- **GitHub Repository:** https://github.com/yoshberry/Velo-Intelligence
+- **Live Dashboard:** https://velo-intelligence.streamlit.app/
+
+### Future Development — VELO INTELLIGENCE 2.0
+
+- AI-assisted business intelligence.
+- Automated executive summaries and downloadable reports.
+- Natural language data exploration.
+- AI-generated explanations of analytical findings.
+- Improved demand forecasting and independent model validation.
+- Integration of more recent and station-level mobility data.
+
+### Final Project Conclusion
+
+VELO INTELLIGENCE has progressed from an exploratory data analytics
+project into a publicly accessible professional portfolio application,
+combining data analytics, SQL, statistical analysis, machine learning,
+business intelligence and interactive data visualisation.
+
+The current application is a historical analytical and demand simulation
+tool, not a validated live operational forecasting system.
+
+All nine core audit stages and cloud deployment activities have been
+completed. Future AI integration remains a planned extension.
+
+**Core Project Audit: 9/9 — 100% Completed**
+
+**Public Release: Completed**
+
+**Cloud Deployment: Completed**
+
+**Project Status: Version 1.0 Completed**
+
+---
+
+*VELO INTELLIGENCE — Turning Urban Mobility Data into Business Intelligence.*

@@ -4,6 +4,17 @@
 
 **Data Analytics | Business Intelligence | Statistical Analysis | Machine Learning**
 
+
+## Live Application
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://velo-intelligence.streamlit.app/)
+
+**[Explore the Live VELO INTELLIGENCE Dashboard](https://velo-intelligence.streamlit.app/)**
+
+The interactive dashboard is publicly available through Streamlit Community Cloud.
+No local installation is required.
+
+
 ---
 
 ## 1. Project Overview
@@ -287,7 +298,10 @@ The Jupyter Notebook can also be opened in VS Code using the project virtual env
 - Evaluate alternative forecasting models against established baselines.
 - Conduct independent out-of-sample model validation.
 - Integrate live weather and rental data.
-- Explore automated reporting and AI-assisted business insights.
+- Integrate AI-assisted business intelligence using validated analytical        results.
+- Develop automated executive summaries and downloadable business reports.
+- Introduce natural language Q&A for interactive data exploration.
+- Explore AI-generated explanations of demand predictions and operational recommendations.
 - Develop operational forecasting capabilities following further validation.
 
 ## 14. Project Conclusion
