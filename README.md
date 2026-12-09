@@ -40,6 +40,18 @@ https://doi.org/10.24432/C5W894
 **Dataset Licence:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 
+### Supplementary Reference Files
+
+The `season.csv` and `weathersit.csv` files provide supplementary
+category definitions based on the UCI Bike Sharing Dataset documentation.
+
+During the data quality audit, the season lookup was corrected to
+reflect the official mapping: 1 = Winter, 2 = Spring, 3 = Summer,
+and 4 = Fall.
+
+The original rental datasets remain unchanged.
+
+
 | Dataset | Observations | Columns |
 |---|---:|---:|
 | Daily rental data | 731 | 16 |
