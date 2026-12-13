@@ -1,7 +1,6 @@
 -- ==========================================
 -- BIKE SHARING PROJECT
 -- SQL DATA ANALYSES
--- Ravenclaw Team 2026
 -- ==========================================
 
 USE bike_sharing;
@@ -111,11 +110,11 @@ GROUP BY season.digit, season.season
 ORDER BY season.digit;
 
 -- Key Findings:
--- Fall has the highest average daily bike rentals.
--- Spring has the lowest average daily bike rentals.
+-- Summer has the highest average daily bike rentals (5,644.30).
+-- Winter has the lowest average daily bike rentals (2,604.13).
 -- Both casual and registered users show their highest
--- average demand during fall.
--- Registered users maintain relatively strong demand during winter.
+-- average demand during summer.
+-- Registered riders have their second-highest average demand during fall.
 -- Casual user demand varies more noticeably across seasons.
 
 -- Calculate average rentals for each month
@@ -250,7 +249,7 @@ ORDER BY day.dteday;
 -- Casual users generate more rentals on non-working days.
 
 -- 4. Seasonal and Monthly Demand:
--- Fall has the highest average seasonal demand.
+-- Summer has the highest average seasonal demand.
 -- June has the highest average monthly demand.
 -- January has the lowest average monthly demand.
 
